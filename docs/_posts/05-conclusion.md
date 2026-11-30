@@ -16,7 +16,7 @@
 
 ### Conclusion
 
-<div style="display: flex; gap: 28px; align-items: center; margin-left: -40px; margin-right: -40px; font-size: 1.05em; line-height: 1.4;">
+<div style="display: flex; gap: 28px; align-items: center; margin-left: -40px; margin-right: -40px; font-size: .8em; line-height: 1.4;">
   <div style="flex: 0.95; text-align: left;">
     <ul style="padding-left: 1.1em; margin: 0;">
       <li style="margin-bottom: 14px;"><strong>Takeaways:</strong> Fine-tuned RoBERTa (96.33% accuracy, 0.7592 Macro-F1) outperformed zero-shot, while Logistic Regression remained competitive</li>
