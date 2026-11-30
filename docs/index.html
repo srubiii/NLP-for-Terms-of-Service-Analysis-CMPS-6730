@@ -3,13 +3,125 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>NLP for Terms of Service Analysis</title>
 
     <link rel="stylesheet"
           href="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/reveal.css">
 
     <link rel="stylesheet"
-          href="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/theme/white.css">
+          href="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/theme/black.css">
+
+    <style>
+        :root {
+            --r-background-color: #101827;
+            --r-main-color: #f1f5f9;
+            --r-heading-color: #5eead4;
+            --r-link-color: #60a5fa;
+        }
+        
+        body {
+            background: #101827;
+        }
+
+        .reveal {
+            color: #f1f5f9;
+            font-family: Arial, sans-serif;
+        }
+
+        .reveal .slides section {
+            text-align: left;
+        }
+
+        .reveal h1,
+        .reveal h2,
+        .reveal h3 {
+            color: #5eead4;
+            text-transform: none;
+            font-weight: 700;
+        }
+
+        .reveal h1 {
+            font-size: 2.2em;
+        }
+
+        .reveal h2 {
+            font-size: 1.6em;
+        }
+
+        .reveal p,
+        .reveal li {
+            color: #f1f5f9;
+            font-size: 0.85em;
+        }
+
+        .reveal strong {
+            color: #5eead4;
+        }
+
+        .reveal a {
+            color: #60a5fa;
+        }
+
+        .reveal table {
+            font-size: 0.55em;
+            border-collapse: collapse;
+        }
+
+        .reveal th {
+            color: #5eead4;
+        }
+
+        .reveal td,
+        .reveal th {
+            border-bottom: 1px solid #334155;
+            padding: 12px;
+        }
+
+        .reveal .slide-number {
+            color: #94a3b8;
+        }
+
+        .reveal .slides section {
+            box-sizing: border-box;
+            padding: 15px 45px;
+            overflow-y: auto;
+            text-align: left;
+        }
+
+        .reveal p {
+            font-size: 0.72em;
+            line-height: 1.25;
+            margin: 10px 0;
+        }
+
+        .reveal ul,
+        .reveal ol {
+            margin-top: 8px;
+            margin-bottom: 8px;
+        }
+
+        .reveal li {
+            font-size: 0.72em;
+            line-height: 1.25;
+            margin-bottom: 6px;
+        }
+
+        .reveal h1 {
+            font-size: 1.9em;
+            margin-bottom: 20px;
+        }
+
+        .reveal h2 {
+            font-size: 1.4em;
+            margin-bottom: 15px;
+        }
+
+        .reveal h3 {
+            font-size: 1.1em;
+            margin-bottom: 10px;
+        }
+    </style>
 </head>
 
 <body>
@@ -38,7 +150,7 @@
             slideNumber: true,
             controls: true,
             progress: true,
-            center: true,
+            center: false,
             transition: "slide",
             plugins: [RevealMarkdown]
         });

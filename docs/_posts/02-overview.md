@@ -1,5 +1,5 @@
 
-# Overview and Problem
+## Overview and Problem
 
 - Terms of Service agreements are often lengthy, complex, and difficult to understand.
 - Important clauses can affect user rights and protections.
