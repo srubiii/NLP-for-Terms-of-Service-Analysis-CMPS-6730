@@ -1,4 +1,3 @@
 
-notebooks/roberta_unfair_tos/
 *.safetensors
 *.pt
