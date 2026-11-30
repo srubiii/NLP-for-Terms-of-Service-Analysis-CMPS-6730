@@ -7,7 +7,19 @@ setup(
     packages=find_packages(),
     install_requires=[
         "click",
-        "flask"
+        "flask",
+        "datasets", 
+        "scikit-learn",
+        "pandas",
+        "numpy",
+        "transformers",
+        "accelerate",
+        "torch",
+        "joblib",
+        "matplotlib",
+        "tqdm",
+        "nbformat",
+        "nbclient"
     ],
     entry_points={
         "console_scripts": [
