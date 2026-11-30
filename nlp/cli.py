@@ -43,6 +43,14 @@ def web():
     click.echo("Starting the Terms of Service web application...")
     app.run_app()
 
+@cli.command()
+def test():
+    """Run the project test suite."""
+    import pytest
+    click.echo("Running project tests...")
+    exit_code = pytest.main(["tests/", "-v"])
+    if exit_code != 0:
+        raise click.ClickException("Some tests failed.")
 
 if __name__ == "__main__":
     cli()
