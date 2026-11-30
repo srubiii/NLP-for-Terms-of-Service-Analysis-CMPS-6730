@@ -11,13 +11,7 @@ from transformers import (
     pipeline,
 )
 
-LABELS = [
-    "ARBITRATION",
-    "LIABILITY",
-    "TERMINATION",
-    "MODIFICATION",
-    "NEUTRAL",
-]
+LABELS = ["ARBITRATION", "LIABILITY", "MODIFICATION", "NEUTRAL", "TERMINATION"]
 
 # Project paths
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
@@ -29,7 +23,7 @@ DEBERTA_NAME = "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli"
 
 MAX_LENGTH = 128
 
-# Zero-shot descriptions from your experiment
+# Zero-shot descriptions
 HYPOTHESIS_MAP = {
     "ARBITRATION": (
         "mandatory binding arbitration or waiving the right "
