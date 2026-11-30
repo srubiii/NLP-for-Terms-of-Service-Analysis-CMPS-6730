@@ -1,0 +1,2 @@
+Model,Accuracy,Macro_F1,Runtime_Minutes,Test_Examples
+Zero-Shot DeBERTa-v3 NLI,0.07965152457996266,0.1351694575451251,93.45701946020127,1607
