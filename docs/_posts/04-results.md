@@ -7,7 +7,6 @@
 | Fine-tuned RoBERTa | **96.33%** | **0.7592** |
 | Zero-shot DeBERTa | 7.97% | 0.1352 |
 
-### Key Findings
 
 - RoBERTa achieved the highest accuracy and macro-F1.
 - Logistic Regression provided a strong baseline.

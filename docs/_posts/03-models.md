@@ -1,6 +1,4 @@
 
-## Dataset and Models
-
 ### Dataset: LexGLUE UNFAIR-ToS
 
 - Original multi-label categories mapped into five single-label categories.

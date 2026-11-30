@@ -1,13 +1,11 @@
 
-## Conclusion and Errors
-
 ### Conclusions
 
 - Supervised models outperformed zero-shot classification.
 - Fine-tuned RoBERTa achieved the strongest overall results.
 - Traditional machine learning remained competitive.
 
-### Errors and Limitations
+### Limitations
 
 - Some clauses were assigned to related but incorrect categories.
 - RoBERTa confused modification with termination in an example.
