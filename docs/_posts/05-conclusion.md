@@ -1,5 +1,5 @@
 
-### Conclusions
+### Conclusion
 
 - Supervised models outperformed zero-shot classification.
 - Fine-tuned RoBERTa achieved the strongest overall results.
