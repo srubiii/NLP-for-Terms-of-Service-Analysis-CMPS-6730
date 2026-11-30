@@ -5,6 +5,6 @@
 
 CMPS 6730 — Natural Language Processing
 
-December 1, 2026
+November 30, 2026
 
 Tulane University
