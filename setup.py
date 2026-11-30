@@ -19,7 +19,8 @@ setup(
         "matplotlib",
         "tqdm",
         "nbformat",
-        "nbclient"
+        "nbclient",
+        "pytest"
     ],
     entry_points={
         "console_scripts": [
