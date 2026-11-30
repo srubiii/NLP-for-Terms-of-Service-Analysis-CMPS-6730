@@ -1,15 +1,13 @@
 
 ## Overview and Problem
 
-- Terms of Service agreements are often lengthy, complex, and difficult to understand.
-- Important clauses can affect user rights and protections.
-- Manually reviewing agreements is time-consuming.
+- Terms of Service agreements are very lengthy, legally complex, and difficult to understand
 
+- Prior Designs used CLAUDETTE and LexGLUE to categorize and flag any unfair clauses
 
-Use NLP to automatically classify Terms of Service clauses into five categories:
-
-- Arbitration
-- Liability
-- Termination
-- Modification
-- Neutral
+- Need to automatically classify Terms of Service into five categories:
+    - Arbitration
+    - Liability
+    - Termination
+    - Modification
+    - Neutral

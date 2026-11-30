@@ -1,20 +1,17 @@
 
 ### Dataset: LexGLUE UNFAIR-ToS
+- LexGLUE UNFAIR-ToS dataset contains annotated ToS from online platforms
 
-- Original multi-label categories mapped into five single-label categories.
-- Significant class imbalance, with Neutral representing most training examples.
+- Transformed LexGLUE's multi-label categories into five single-label categories
+
+- Class imbalance with Neutral representing the most clauses in the dataset
 
 ### Classification Models
+1. **TF-IDF + Logistic Regression** - Unigram/Bigram baseline with balanced class weights
 
-1. **TF-IDF + Logistic Regression**
-   - Traditional machine learning baseline.
+2. **Fine-tuned RoBERTa** - Supervised transformer with max sequence length of 128 and 2 epochs
 
-2. **Fine-tuned RoBERTa**
-   - Supervised transformer-based classification.
+3. **Zero-shot DeBERTa** - Predicts categories without task-specific fine-tuning
 
-3. **Zero-shot DeBERTa**
-   - NLI-based classification without task-specific fine-tuning.
-
-### Evaluation
-
-Accuracy and macro-F1.
+#### Evaluation 
+- Accuracy (overall performance) and Macro-F1 (category performance)
