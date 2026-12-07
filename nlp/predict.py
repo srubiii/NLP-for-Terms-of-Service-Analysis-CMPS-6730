@@ -13,7 +13,7 @@ from transformers import (
 
 LABELS = ["ARBITRATION", "LIABILITY", "MODIFICATION", "NEUTRAL", "TERMINATION"]
 
-# Project paths
+#Project paths
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
 LOGISTIC_DIR = PROJECT_ROOT / "artifacts" / "logistic_regression"
@@ -23,7 +23,7 @@ DEBERTA_NAME = "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli"
 
 MAX_LENGTH = 128
 
-# Zero-shot descriptions
+#Zero-shot descriptions
 HYPOTHESIS_MAP = {
     "ARBITRATION": (
         "mandatory binding arbitration or waiving the right "
@@ -52,7 +52,7 @@ DESCRIPTION_TO_LABEL = {
     for label, description in HYPOTHESIS_MAP.items()
 }
 
-# Cached model objects
+#Cached model objects
 _logistic_vectorizer = None
 _logistic_model = None
 
@@ -75,7 +75,7 @@ def load_logistic():
             raise click.ClickException(
                 "Logistic Regression model files were not found. "
                 "Save the trained vectorizer and classifier from "
-                "your analysis.ipynb first."
+                "analysis.ipynb first."
             )
 
         _logistic_vectorizer = joblib.load(vectorizer_path)
@@ -85,7 +85,7 @@ def load_logistic():
 
 
 def load_roberta():
-    """Load your fine-tuned RoBERTa model."""
+    """Load fine-tuned RoBERTa model."""
 
     global _roberta_tokenizer, _roberta_model
 
