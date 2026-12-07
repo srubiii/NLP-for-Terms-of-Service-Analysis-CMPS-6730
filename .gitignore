@@ -1,3 +1,6 @@
-
+.venv/
 *.safetensors
 *.pt
+__pycache__/
+roberta_unfair_tos/
+notebooks/roberta_unfair_tos/
