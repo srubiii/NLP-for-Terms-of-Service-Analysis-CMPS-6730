@@ -4,6 +4,7 @@ from setuptools import setup, find_packages
 setup(
     name="tos-nlp",
     version="0.1.0",
+    description="NLP for Terms of Service Analysis",
     packages=find_packages(),
     install_requires=[
         "click",
@@ -20,11 +21,13 @@ setup(
         "tqdm",
         "nbformat",
         "nbclient",
-        "pytest"
+        "pytest",
+        "matplotlib",
     ],
     entry_points={
         "console_scripts": [
             "nlp=nlp.cli:cli",
         ],
     },
+    python_requires=">=3.10",
 )
