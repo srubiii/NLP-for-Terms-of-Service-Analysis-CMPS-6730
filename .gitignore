@@ -4,3 +4,4 @@
 __pycache__/
 roberta_unfair_tos/
 notebooks/roberta_unfair_tos/
+*.egg-info/
